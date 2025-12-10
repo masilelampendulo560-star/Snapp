@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Snapp",
-    "slug": "Snapp",
+    "name": "Snap",
+    "slug": "Snap",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,17 +13,36 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.molebogeng.snap",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs access to your camera to take photos for posts and reels.",
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photos to upload media to your feed.",
+        "NSMicrophoneUsageDescription": "This app needs access to your microphone for recording videos.",
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to show nearby users and geotag posts."
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.molebogeng.snap",
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-video"
+    ]
   }
 }
