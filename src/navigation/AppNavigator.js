@@ -1,4 +1,4 @@
-```javascript
+
 import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
@@ -44,9 +44,9 @@ function MainStack() {
       }}
     >
       <Stack.Screen name="MainTabs" component={MainTabNavigator} />
-      <Stack.Screen 
-        name="CreatePost" 
-        component={CreatePostScreen} 
+      <Stack.Screen
+        name="CreatePost"
+        component={CreatePostScreen}
         options={{ presentation: 'modal' }}
       />
       <Stack.Screen name="Camera" component={CameraScreen} />
@@ -65,7 +65,7 @@ export default function AppNavigator() {
   const { user, isLoading } = useAuth();
 
   if (isLoading) {
-    return null; 
+    return null;
   }
 
   return (
@@ -74,4 +74,4 @@ export default function AppNavigator() {
     </NavigationContainer>
   );
 }
-```
+
